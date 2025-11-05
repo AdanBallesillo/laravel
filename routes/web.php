@@ -4,7 +4,7 @@ use Illuminate\Support\Facades\Route;
 
  //Ruta Principal
 Route::get('/', function () {
-    return view('Index.index');
+    return view('Index.Index');
 } )->name('inicio');
 // Ruta para contacto
 Route::get('/contacto', function () {
